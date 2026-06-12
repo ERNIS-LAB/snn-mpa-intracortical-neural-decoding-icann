@@ -1,0 +1,32 @@
+Device: cuda
+Loaded pretrained model from ./best_baseline_snn_indy_20161005_06/best_model_indy_20161005_06_2.pt (epoch 2)
+Loading indy_20161005_06.mat
+Data loaded: 96 channels, 93501 timesteps
+Split: train=47071, val=22138, test=24292
+Loading indy_20161027_03.mat
+Data loaded: 96 channels, 144740 timesteps
+Split: train=76386, val=33828, test=34526
+
+--- Baseline (no adaptation) on day k ---
+  R2: 0.152215  MSE: 0.067920
+
+LoRA parameters: 1280 / 15744 total (8.1%)
+
+--- TTA Training (10 epochs, patience=10) ---
+  Epoch   1 | LR: 0.000500 | Train KL: 7.0851 | Val KL: 215.5599 | R2: 0.153974 | MSE: 0.067790
+  Epoch   2 | LR: 0.000488 | Train KL: 3.6270 | Val KL: 129.6562 | R2: 0.244073 | MSE: 0.060558
+  Epoch   3 | LR: 0.000452 | Train KL: 2.3988 | Val KL: 63.4619 | R2: 0.403950 | MSE: 0.047723
+  Epoch   4 | LR: 0.000397 | Train KL: 1.5841 | Val KL: 42.7818 | R2: 0.483058 | MSE: 0.041394
+  Epoch   5 | LR: 0.000327 | Train KL: 1.2123 | Val KL: 37.7138 | R2: 0.462734 | MSE: 0.043001
+  Epoch   6 | LR: 0.000250 | Train KL: 1.0941 | Val KL: 36.7197 | R2: 0.434188 | MSE: 0.045243
+  Epoch   7 | LR: 0.000173 | Train KL: 1.0535 | Val KL: 35.7157 | R2: 0.425159 | MSE: 0.045952
+  Epoch   8 | LR: 0.000103 | Train KL: 1.0373 | Val KL: 36.0647 | R2: 0.417841 | MSE: 0.046536
+  Epoch   9 | LR: 0.000048 | Train KL: 1.0274 | Val KL: 35.9286 | R2: 0.416833 | MSE: 0.046620
+  Epoch  10 | LR: 0.000012 | Train KL: 1.0213 | Val KL: 36.1359 | R2: 0.416746 | MSE: 0.046633
+
+--- Final Evaluation on day k ---
+  Baseline R2: 0.152215  MSE: 0.067920
+  Adapted  R2: 0.425159  MSE: 0.045952
+  Delta    R2: +0.272944
+
+Saved adapted model to ./tta_snn_indy_20161005_06/tta_lora_indy_20161027_03_2.pt

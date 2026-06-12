@@ -1,0 +1,43 @@
+Using device: cuda
+Loading indy_20161005_06.mat
+Data loaded: 96 channels, 93501 timesteps
+Split: train=47071, val=22138, test=24292
+Model created with 14464 parameters
+
+Model Footprint: 57,936 bytes
+Initial Connection Sparsity: 0.00%
+
+================================================================================
+Initial state (before training)...
+================================================================================
+Initial Val Loss = 0.085446 | Test: MSE=0.103936, R²=-0.0000, Sparsity=99.81%
+
+================================================================================
+Starting training...
+================================================================================
+Epoch   0: Train Loss = 0.038220, Val Loss = 0.038573 | Test: MSE=0.045177, R²=0.5659, Sparsity=97.47%
+Epoch   1: Train Loss = 0.025422, Val Loss = 0.036005 | Test: MSE=0.047253, R²=0.5464, Sparsity=95.98%
+Epoch   2: Train Loss = 0.023013, Val Loss = 0.035700 | Test: MSE=0.046456, R²=0.5533, Sparsity=94.42%
+Epoch   3: Train Loss = 0.022346, Val Loss = 0.036595 | Test: MSE=0.046925, R²=0.5486, Sparsity=93.24%
+Epoch   4: Train Loss = 0.021418, Val Loss = 0.034754 | Test: MSE=0.041500, R²=0.6016, Sparsity=92.32%
+Epoch   5: Train Loss = 0.020910, Val Loss = 0.037094 | Test: MSE=0.046575, R²=0.5524, Sparsity=91.71%
+Epoch   6: Train Loss = 0.020525, Val Loss = 0.033951 | Test: MSE=0.042290, R²=0.5940, Sparsity=91.46%
+Epoch   7: Train Loss = 0.020130, Val Loss = 0.039509 | Test: MSE=0.046882, R²=0.5497, Sparsity=91.29%
+Epoch   8: Train Loss = 0.019992, Val Loss = 0.037292 | Test: MSE=0.042031, R²=0.5966, Sparsity=91.22%
+Epoch   9: Train Loss = 0.019785, Val Loss = 0.039705 | Test: MSE=0.046238, R²=0.5562, Sparsity=91.10%
+
+================================================================================
+Training complete. Loading best model...
+================================================================================
+Loaded best model from epoch 6
+
+================================================================================
+FINAL TEST RESULTS
+================================================================================
+  MSE:                  0.042290
+  R² Score:             0.5940
+  Activation Sparsity:  91.46%
+  Connection Sparsity:  0.0000
+  Model Footprint:      58,712 bytes
+  Effective ACs:        1127.28
+================================================================================
