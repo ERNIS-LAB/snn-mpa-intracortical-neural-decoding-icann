@@ -2,6 +2,18 @@
 
 Spiking Neural Network (SNN) decoder for primate reaching tasks with unsupervised Test-Time Adaptation (TTA) via KL divergence on membrane potentials.
 
+## Citation
+
+```bibtex
+@inproceedings{tang2026mpa,
+  title={Test-Time Adaptation of Spiking Neural Networks for Intracortical Neural Decoding using Membrane Potential Alignment},
+  author = {Tang, Guangzhi},
+  booktitle={2026 International Conference on Artificial Neural Networks (ICANN)},
+  pages={1--12},
+  year={2026}
+}
+```
+
 ## Environment Setup
 
 Requires Python >= 3.10 and [uv](https://docs.astral.sh/uv/).
